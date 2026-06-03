@@ -2,7 +2,7 @@
 
 22 years in financial services across incident management, release, change and operational resilience. Currently using AI to build tools that my domain expertise tells me practitioners actually need.
 
-Not a developer by background. Everything here was built iteratively with Claude (Anthropic) — architecture, implementation and refinement — as part of active upskilling in AI-assisted product development.
+Not a developer by background. Everything here was built iteratively with Claude (Anthropic) covering architecture, implementation and refinement, as part of active upskilling in AI-assisted product development.
 
 ---
 
